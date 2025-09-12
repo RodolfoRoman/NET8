@@ -1,0 +1,6 @@
+@BitSuite.Api_HostAddress = http://localhost:5077
+
+GET {{BitSuite.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,32 @@
+﻿@using BitSuite.Mvc.DTO
+@model IEnumerable<ProductoDto>
+
+
+<h2>Productos</h2>
+<p class="d-flex gap-2">
+    <a class="btn btn-primary" asp-action="Create">Nuevo Producto</a>
+    <a class="btn btn-outline-secondary" asp-action="ExportPdf">Descargar PDF</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Categoría</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var producto in Model)
+        {
+            <tr>
+                <td>@producto.Id</td>
+                <td>@producto.Codigo</td>
+                <td>@producto.Nombre</td>
+                <td>@producto.PrecioBase</td>
+            </tr>
+        }
+    </tbody>
+
+</table>
